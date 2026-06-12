@@ -1,0 +1,215 @@
+2026-05-31 12:28:39,007 - INFO - Сервер запущен
+2026-05-31 12:28:39,136 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-31 12:28:39,136 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-31 12:28:39,138 - INFO -  * Restarting with stat
+2026-05-31 12:28:39,962 - INFO - Сервер запущен
+2026-05-31 12:28:39,977 - WARNING -  * Debugger is active!
+2026-05-31 12:28:39,980 - INFO -  * Debugger PIN: 337-274-362
+2026-05-31 12:30:11,740 - ERROR - 127.0.0.1 - - [31/May/2026 12:30:11] code 400, message Bad request version ('jj\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x93\xca\xca\x00\x00\x00-\x00\x02\x01\x01\x00\x05\x00\x05\x01\x00\x00\x00\x00\x003\x04\xef\x04\xed')
+2026-05-31 12:30:11,754 - ERROR - 127.0.0.1 - - [31/May/2026 12:30:11] code 400, message Bad request version ('\xfa\xfa\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063ZZ\x00\x00\xff\x01\x00\x01\x00D\xcd\x00\x05\x00\x03\x02h2\x00')
+2026-05-31 12:30:11,773 - INFO - 127.0.0.1 - - [31/May/2026 12:30:11] "[31m[1m\x16\x03\x01\x07\x00\x01\x00\x06\xfc\x03\x03G\xbd\x0f\x98\x1ai\xdf3\x1cv\xfc­\xbe\x01\xba\xcd%¦\xf7/\x10\xba8\xc9\xe4\x1a\xcd\x90\xc7·\x96\x96 \x14\xed\x19\x9b\xc9T~\xd8\x00d\xc96\xd9\xcc\xd8R_\x02]|\xa1\x7f»t\x80zX\xea\x89\\;\x16\x00 jj\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x93\xca\xca\x00\x00\x00-\x00\x02\x01\x01\x00\x05\x00\x05\x01\x00\x00\x00\x00\x003\x04\xef\x04\xed[0m" 400 -
+2026-05-31 12:30:11,774 - INFO - 127.0.0.1 - - [31/May/2026 12:30:11] "[31m[1m\x16\x03\x01\x06 \x01\x00\x06\x9c\x03\x03\xc8\xe8\xcc"5&^\xa8\xa1\xfb\xf1\x02<{>\x0f\x88\xbe\xdb\x10O\x91\x8c9\xdeM\x90\xc8¦\x9a¦\xd0 \xef#\xe8\x95«\x0e|}\xe4\x8a\x09,Z\x8dC\xe6_\x07§4LfbQ\xdc\xf5\x81d<h\xf2\xfb\x00 \xfa\xfa\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063ZZ\x00\x00\xff\x01\x00\x01\x00D\xcd\x00\x05\x00\x03\x02h2\x00[0m" 400 -
+2026-05-31 12:30:11,776 - ERROR - 127.0.0.1 - - [31/May/2026 12:30:11] code 400, message Bad request version ('jj\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06S\x9a\x9a\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00+\x00\x07\x06\xaa\xaa\x03\x04\x03\x03\x00')
+2026-05-31 12:30:11,777 - INFO - 127.0.0.1 - - [31/May/2026 12:30:11] "[31m[1m\x16\x03\x01\x06\xc0\x01\x00\x06\xbc\x03\x03p)\x1a\xc5\x03\xea\xec\x85\xd1\x17\x08\xf5\xde\x11\x85\xb2\x8cJ,\x1f\x84\xe2\x85\x0c\x8dT}\xb4¶\xee\x8d\xb2 »\x02\x9b\x1c:l\xcctKvq\x84Bu\x10\x9b\xd7\xb3®\xd8\x1e\x03\x1b\x8b\xfb\xa1tR.}\xd3b\x00 jj\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06S\x9a\x9a\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00+\x00\x07\x06\xaa\xaa\x03\x04\x03\x03\x00[0m" 400 -
+2026-05-31 12:30:11,777 - ERROR - 127.0.0.1 - - [31/May/2026 12:30:11] code 400, message Bad request version ('.\x92T\xcc}F\xb2\xb2ju\x80±\x1apT\x90±\xc6\x19]\xf1!\x93»:\xf3µ+S»\x840e\xbfI7\x9ar\xdb\xc3$')
+2026-05-31 12:30:11,777 - INFO - 127.0.0.1 - - [31/May/2026 12:30:11] "[31m[1m\x16\x03\x01\x06 \x01\x00\x06\x9c\x03\x03\xcd\x88\x08:\x93xµ\x0f¶\x9b\xc1\xc1)#\xdc\xd7¤E\xeeW\x91A\x0d°\x83\x82\x9f\x1f=.Mo \xed\x8eDm\x97\x19\xd2\x07\x9a\xf9?\x87\x96HM\xa3\xdeb\x9d\x93\x16]\xa5\xdem\xb3\xbd\xaao-#­\x00 \xfa\xfa\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063ZZ\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x003\x04\xef\x04\xed\xea\xea\x00\x01\x00\x11\xec\x04\xc0\xf9|u\xa8G\xc5i\xe2±\xdf©\x08\xf8E&=©\xc2\x81\x9a\xbe\xc3\xf9o\x01\x894\x05H\x17HJ\xcbFe:°\xe9D\xe9\xf7\x08s\xc9N\xf8!4HJ\x13\xd1\xcc\xc2(\xc1g\xb8¶·}\xc08\x091Y\xf2\xaa[\xd7¦\x9e\xee\xdc(\xe4)\x9c1\xf8\x98\x91\xc6\x84e9¦e\x81XAµN\x91\x100L)\x1d\x88\x9b­ri\x96Y\x84Y0\xc9\x9c\xbc\xa1_\xc5\x16\xc5\x7f\xb3\x0e\x95c\x96©;\x14hsl\x15\x97)\xda\xa3\x02\xdcJj/\x02DU\xd7x\xa8\xaaGj\xc9\x9f\xbf\xfa\x7f:I\xa1@\xfb\xc2\xa19f)W.\xc1\x94\x8a\xe5\x89W\x1eLD\x9e\xb9\x05»\x11p\xc38:\xcc¤\xc8\x10\x80z\xb9¦\xc7\xd6Y\x87D¤\x02¬E\x89\x06\xb8}©P\x80U\xcb'6\x90H\x85\xf6k\xf6§Y||\xbe\xce!:1\xc3\x0b\xcc\x91¤c\xfa?\xc5s\x0e\x9dj)\x99\xe4\x89\xbf\x91\x16\x17u;Q\xa5\x17J\xe6&zV¶F\x96k_'B¦\xc3=\xc9y\x03\x04\xca#\x92\xe4i\x84\xc2\x7f,Xe\x00a{V©\xbe@Wc\x11\x928\xda\x9c©\x9f\xe3v\x19 U\xbf\x90\x84-RuU\xeaD\xfb\x85.\x92T\xcc}F\xb2\xb2ju\x80±\x1apT\x90±\xc6\x19]\xf1!\x93»:\xf3µ+S»\x840e\xbfI7\x9ar\xdb\xc3$[0m" 400 -
+2026-05-31 12:31:30,129 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:30] code 400, message Bad request version ('ZZ\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06S')
+2026-05-31 12:31:30,130 - INFO - 127.0.0.1 - - [31/May/2026 12:31:30] "[31m[1m\x16\x03\x01\x06\xc0\x01\x00\x06\xbc\x03\x03\x15\xe0\x83l\xe4\x12]fi\xc7\xd2TP3­$U\xd5\xf0\x1f\x8e\xd9\xca\xb9\xdc\xc0)·\x95D\x1a\x0c Q\x07\x9b\xf8N\x1e\xe1«¤~_\xce\x99\xa5\xe0\x1f\xfb\x9e¶\\\xff\xbe\xd0\xc6\x095|_\x96\xf5&\xc8\x00 ZZ\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06S[0m" 400 -
+2026-05-31 12:31:30,130 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:30] code 400, message Bad request version ('\x02h2\x08http/1.1\x00\x1b\x00\x03\x02\x00\x02\x00-\x00\x02\x01\x01\x003\x04\xef\x04\xed')
+2026-05-31 12:31:30,131 - INFO - 127.0.0.1 - - [31/May/2026 12:31:30] "[31m[1m\x16\x03\x01\x06\xe0\x01\x00\x06\xdc\x03\x03U®\x1f~\xfd\x81\xba-q\xdaR\x82\x9b\x9f\x1f\xecm#\x8d\xcb\x15\xc6fL\xe1\xd9\x9f\xe2\x084dK °e\xcdxS\xde "\xf0eD\xc2\x97)~\x047\x9d\x90[\xdc\xb4\xc8\x85·\x11s\x86®w\xefa\x00 \xea\xea\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06s::\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x1b\x00\x03\x02\x00\x02\x00-\x00\x02\x01\x01\x003\x04\xef\x04\xed[0m" 400 -
+2026-05-31 12:31:30,132 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:30] code 400, message Bad request version ('\x02h2\x08http/1.1\x003\x04\xef\x04\xed')
+2026-05-31 12:31:30,132 - INFO - 127.0.0.1 - - [31/May/2026 12:31:30] "[31m[1m\x16\x03\x01\x06\xe0\x01\x00\x06\xdc\x03\x03\xfbc\xe8\x0b\xa1\xf0{\xf0[5FS\xe8\x1bR?I3\xd1\x94\xfa\x99\x0b\xcf\xb4\xdd\xe6MVo\xdb# '\xda\x8f\xffZ\x07\x8c\xdd\x9aW\x8c\xec&\xee\xf4\xd9\xcfC\x9f\xc1]>\xe9® \xa1\xd1\x05\xdbiu¶\x00 \xba\xba\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06s\xca\xca\x00\x00\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00\x1b\x00\x03\x02\x00\x02\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x003\x04\xef\x04\xed[0m" 400 -
+2026-05-31 12:31:30,133 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:30] code 400, message Bad request version ('\x7fV\xbe\xefg\xfb8±\xe2D\xcd\x00\x05\x00\x03\x02h2\x00+\x00\x07\x06')
+2026-05-31 12:31:30,134 - INFO - 127.0.0.1 - - [31/May/2026 12:31:30] "[31m[1m\x16\x03\x01\x06 \x01\x00\x06\x9c\x03\x03DnbP\xc7A\xf6\x01\xb9\xe7\xc4Aa\x9bln\xea\x03\xba<~\x17\xe4\x16\x1ah`\x0e44©a \xbd\x8cnmDy-\x9c\x1b¤\x9bG\x07\xb2"\xeah#\xd7)c\x9b:\xe6\x84\x0b\x92\x0f\x1e\xd0\xd2\x0b\x00 ZZ\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063\x9a\x9a\x00\x00\x003\x04\xef\x04\xed\xba\xba\x00\x01\x00\x11\xec\x04\xc0X\xd4\xc3\xcf&E|\x04C:\xf1Li\xfbD\xc1\xe39\x0cp\xc4\xd5pu+\xd4j\xa8\xd5X\x90$\x99m4\xb4©{\xba\x86\xf7]\xd7\xe8u\xcdj\x19^\x85\xba(3\xb9=h§\x05F\xa3H\xd2\x8d"»y®\x17°\x8e\xa3:|\xeaJ/D®$\x05¬\xf7hl\x90%\xa80¦\xa83\x98\x05:\xa3\xc8»\x93\x9c\x06F\x1c\xf5\xda8%|0­\x12\xa1\xbak:t\x17u}8·\x05\x14\x14|\x11\x97/l\xa1\x1a°¤W\xc6\x81¤\xa5\x12\xf2\xd3A\xe4\x9b\x13\xe2<\xb4(\xd2\x87»\xc2[{*7\xdd \x9d4\xe4\x81\\!\xcb|[\x0bK\xd98·t\xa1\x9d\x05"«#\x06\x86\xdb\x0crC®=\x90d\xea¦\x04\x9bFa°\x88\x03\xaa3\xa3\x8f\xc1)\x8aiN\x00tO\x03\xf2`\xb4\xea\x89\xe8\x12]\x97\x91\x8e\x84x\xcd\xd2\x03\xb8\x87b¶D\x00%\x80\x08C\xca±'m\x02Lv\xd5\x90a\xc5\x82\x1a\x83\x05\x9b\x98o\xfd\xe2\xc0\xc9{q\xfc\xa8K\xf4\xe5\x92 \xea\x07\xd1«\x94_8µ\xec\x11\x87`F\xc2uRB\x96f\xcbB\x85\x8fy\xe8\x9f\xe1\x8c\x91\x9f`-\xbe\xf3!\xe5\xf5_\xd3cyG8\x1a\xc3\xe7f\x1d\x86%QS\x993\x1b!k\xc9b±\xa3\xc4\xdd)\x17\x1aQ/\x99\x85\xc5\xdd:°:\xc1\xa5w\xd3+«\xe5- \xe7&9&-k«\x1bf\xfc\x92U6r\x11\xf6C§\xe0X\xc4Ch:p\x91"+±\x9f\xfc_\xde \xbc\xb8J«\x04\xfb\x9b\xd8\xe2x\xd6\x11pL·§\x91\x08¤\xb2\x06°\x8c\x09*Pq\xcf\x07,J\xc8i\x0d\xf0\x01\xc8\x0e\x19^@s¶\x81a#U\x01\x0d¦\xeb2r\xfbx7\xa2\xa8o\xe7\x16\x89\xa5\xcb\xd3d\x18F\x91\x1a\xb82\xcad\xe8\xa19\xd3¶¶\xf0nx\xd9]\x10\xe91K,t\xfb\xc2\x89\x04\xa8P¦\xf0"\xfdc\x976\x09|.\x04k\xd2\xf5\x14u\x15;\xeb\xf4s\xce\xa3E\xb3\xc5]\xeb\xd3\x0c^l\x97\xeaU}$E\x06\x9b\x9a+\xe6\xcbL\xc2\x11\x8e\xa8±\x9b\xdb\x141G\xf3wI\xd7ZR\xca\x0f\x7fDK\xba\x91Q\xbe3$\x80T\xcb\xef6\x0fi°wa`?O§\x82@L¤L"Z\x8a;\x86\xd8Tx\x06«L\x1e\x90\x9d\xd3\xc2\x1f«*\xcd\xde\x9cI\x18\xdc\xaa\xf7\x97\xa3H\xc3(¤µ\x1e\x1d\xfc&\x10\x88Tz\xcaT\xd0¤K\xdc#µqg)\xb4\x91<~a\x00MbP»Z\x08d( \x8cv\xc2\x85\x95­\x97\xb9H\x91\xe2\x0e\x1aED/\x86\x93\x89\xf0o(\xf3\xc2\x82Iq-9\xcc\xe8¬k1\x04N\x0cv\x97¬"\x09\x84\x85\x1a\x14¦\x9b\xa1\xf0\xcf\xee\x18\x00\xf4\xaa'R&\xa2\xd3\xba\xa3\xfa4X#«L]\x963\xd5f\x9e\x9f8\x1f\xc1\x1c\xc5\xfc\xf9·W¤\x84\xf5\xe4\x1c\x09¦j\xc3\xd4\xc3P\xf8\x1f|$%d[\x94\x0c\xd17B;\xcbQ\x0c"\xffCW[\x02 \xc1RIo2Z\xdf\x12\xce\x9f\x83\xa3\x15\x9c\x907\xa3\xa5Dp\x01vc1\xfaP\x00\x0e:\x0b\x13\xb8As\xd1,\x9b\x92#6y\x15\xbd\x1a \x8a|\xa1\x91\xeb\x0c*\x88·\xd5b\x1687\x03{\x1c\xc5 \xeb(\xfc\x18h\xf4e\xc0i\xd4\x1b\x0c\xe4®\xe7a\xb4j\x87_\x15\xe1\xc7\x9d\xecp\x9fx\x8fp\xa5\x10\x90d'\x7f45\x9b8\x03\xe9v4\x0f\xf7+\x13\x93-\x1c\x02\xaf"$8\x0e\xf0c\xed\xd6t1s®&0\x0d\xee\x16!%f\x86\x10g\x14\x11\x89\x07\xa5»\x85\xf8w<\xc1\xec}d\xbc\x9be¤\xc6Xh\xc0T\x92\x05\xe6)\x10\xe4\x00(¶z\x987V \xe8\xd5±\x83\xca¦o¬\xc9\x0e\xb8°\xe9\xf7\x8b\xc5\xdcX=\x99\xc8\x05#G\xc7s\x11\x9e6\x1c\xe3¬R\x834\x0f\x03xy%\x01j\x00\xb3\x09e\xbca1\xa2V\xf2\x91\x0d\xedjB\xf5\xf9$l\x82)\x9a\xe2b\xbfr&(T®H\xfb\xb96¦6\x19\x176?g@FT\x86TG:H\xe0\x13\x93\xc10\xeaY; \xd4\x06\xd9\xd0L+\xe2x\x9cVJB\x1b\x18\xa5\xc9y^h\x1fx\xc0B\xdb\x9b\xc7¤\xd3k{\xc7\xa2\x8f!N\x1bV>5\x08L\x8c«\xa3 B\x08\xd1\xe8\x04-\xfa6\xdf\x97\x1f\xc5"\x94\xbd;T\x14\xb9I\xf2«\xc8\xd3\x93\x91\xc9\xc8¤gk»\xe9\x89\xc2\x8a\x9c\x9b\x98\xe21\x1fl\x9b\x94xG\x862\xbc\x9b\xd6\x10;\x99p\xd6\x9c\x09W\x11e\xc9\xb8D\x03\xec;\xd4j\xdc\\\x83\xdb\x88\xb4xR\x81\xf3Y1z\x1b\x98\x17\xd6\xd4\x00\x84\xec\xda\x9c\xd5Uo\x85\xdf\xda)\xbdN§\x1e\x86o¶\xe0m\x1d9K\xc9VE\x86\xfdW\x1eK\x16\x0c\xd9\x10\xd8$\xedFE\xd0\xd50\x00\x1d\x00 pb\x98D\x89\x11\xc0'P\x1a\x1f± \xfe\xbe\xd0<\xb29\xcdh\xf2^\xe5O\xf2\x1b\xafl\xce\xbe8\xfe\x0d\x00\xba\x00\x00\x01\x00\x01\x1a\x00 \x8e\xd3Zh\xc5\x1b\x7f\xec\xd6d\xfdq\x7fF\x93\xb3\x13\xf0\x9b\xe8\xaa\xd5\x1fµ¦\xf6\xc4·«:\\{\x00\x90\x93&\xf1N¬\xfeD\xd9®\xb2\x96\xca\x9c}#R7\xce\x00+\xd8y3Z\xbf?x =\x83(\xc2\xba\x01;\\®\x02\xdb\xf61±\x1bks\x81\xc1}\xd2\xe2&\x8c\x19\xd8Q\xd2\xfe\x96\x10\xde&\\h\xcc!P3;\xe2\xaf\x7f&g6\xfc\xd9T:\xbd\x1a\xf7\x05\x88\xda\xc4\x82\xcf\xce\xe33\xf9o<A\xcf\xc0P\xb9µ\xc4\x8aP\xb4%\xc2\x1b\xe5\x1cj\x15_\xbe\x13\xb9/\xce\x83\xaa\xc1\xfc\xc1\xaa\x0b\x9bJO·<\xed­H'«9\x09\x7fV\xbe\xefg\xfb8±\xe2D\xcd\x00\x05\x00\x03\x02h2\x00+\x00\x07\x06[0m" 400 -
+2026-05-31 12:31:57,448 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:57] code 400, message Bad request version ('i\xba\xbe9\x90\x00G\xca\x80g\xf0\xe3\xc7_Sp\xcf=\x01\x0eI\x00\xd5l\x862\xcf\x97sUQ\x14\xc8.\x9cq\xbc\x04\x1b')
+2026-05-31 12:31:57,449 - INFO - 127.0.0.1 - - [31/May/2026 12:31:57] "[31m[1m\x16\x03\x01\x06 \x01\x00\x06\x9c\x03\x03u;C=\xf6\x06±\xc8\xcf\x9a$\x92¬\xb2x\x11X\x84\x8e\xd6P­\xfa\xe7 ;GR\xcf\x04`\x94 \xcf+F\xb9t\xce\x8b&®\xed\xc1\xcfze\xd8@\x88\xd4\xf8\xc9\x16["\x1b\xe9¦\xf5\x14\x13'qg\x00 \x9a\x9a\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063\xea\xea\x00\x00\x00-\x00\x02\x01\x01\x00+\x00\x07\x06ZZ\x03\x04\x03\x03\x00\x0b\x00\x02\x01\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00#\x00\x00\x00\x17\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\xfe\x0d\x00\xba\x00\x00\x01\x00\x01\xd4\x00 \xfaN[fs\xd7\x88}\xe5\xbf\xfd\x87;\xd8\x9e(|\xe4\x106\xd2¶x-YKJ\xbe\xa1:P\x1f\x00\x90h\xbd\x9a\xdf\xe3\x89I\x98>\x16\xdf\xb9 ]\xf3\x10\x9c\xe4F,\x19\x1d}\x85\x92>_\xd2\x8e\xe1\xe0p\xb2·\x96\xc7!\xee\xa2\x9dd\x83\x06QG\x09`hm\x08G¦\xc8d\x9c\xdd\xf7\xd8\x0b|\xbe\x996UHs0@5\xe5\xb2\x9f\x88\xcdµ\x14\xe3[\x98\xd5\xcb\xc7j ±\xfd{|nq(Z\x1ci\xba\xbe9\x90\x00G\xca\x80g\xf0\xe3\xc7_Sp\xcf=\x01\x0eI\x00\xd5l\x862\xcf\x97sUQ\x14\xc8.\x9cq\xbc\x04\x1b[0m" 400 -
+2026-05-31 12:31:57,450 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:57] code 400, message Bad request version ('\x9a\x9a\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063\x8a\x8a\x00\x00\x00\x17\x00\x00\x00\x1b\x00\x03\x02\x00\x02\xff\x01\x00\x01\x00\x00')
+2026-05-31 12:31:57,450 - INFO - 127.0.0.1 - - [31/May/2026 12:31:57] "[31m[1m\x16\x03\x01\x06 \x01\x00\x06\x9c\x03\x03.\xa1\x16\x84\xb3\xf6AV\xb4\x0f0E\x0fR¤\xa3\x93S\xd1\xbe\xc9F$®\xff`\xb8\xc6\x03\xef\xdd8 \x13\xd1\x8b?®1X¬\xcc\xf8§E\x87\xc3PW\xf4{\xf2pP4*H\xba)\xf1\x1a\x84\xcf\xff4\x00 \x9a\x9a\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063\x8a\x8a\x00\x00\x00\x17\x00\x00\x00\x1b\x00\x03\x02\x00\x02\xff\x01\x00\x01\x00\x00[0m" 400 -
+2026-05-31 12:31:57,453 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:57] code 400, message Bad request syntax ('\x16\x03\x01\x06\xc0\x01\x00\x06\xbc\x03\x03}\xd1S#=\xe2\x18\xc1\x95\xcb"f6CmF\xcbf\xdf®]\x98\xf5>\x18\x07\x13\xa3j\x7fdZ ')
+2026-05-31 12:31:57,454 - INFO - 127.0.0.1 - - [31/May/2026 12:31:57] "[31m[1m\x16\x03\x01\x06\xc0\x01\x00\x06\xbc\x03\x03}\xd1S#=\xe2\x18\xc1\x95\xcb"f6CmF\xcbf\xdf®]\x98\xf5>\x18\x07\x13\xa3j\x7fdZ [0m" 400 -
+2026-05-31 12:31:57,454 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:57] code 400, message Bad request version ('¤\xb9\x91\xc1\x94\x06\xf1\xc6$\xd9')
+2026-05-31 12:31:57,454 - INFO - 127.0.0.1 - - [31/May/2026 12:31:57] "[31m[1m\x16\x03\x01\x06\xc0\x01\x00\x06\xbc\x03\x03\xca\xe7dp\xd7yL\x9e°\x93\x08\xd6\xa5\x03#\x14+\x96"\xcf\xe9\x9a\xd2\x1d\xc8\x98n\xf1\xfd\x92\xd3c x\x1e\xf2\xd2\xbcw \x19\xfd\xe2m\xe8\x1f\xbc©S\x95\x0e\xe4\xd6\xb3<hj\xe4\x1d\x9d?Y\xaa\x86\x1e\x00 \x9a\x9a\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Sjj\x00\x00\xff\x01\x00\x01\x00\x00#\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\xfe\x0d\x00\xda\x00\x00\x01\x00\x01\x85\x00 ¤\xb9\x91\xc1\x94\x06\xf1\xc6$\xd9[0m" 400 -
+2026-05-31 12:31:57,457 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:57] code 400, message Bad request version ('\x97x\xf6¤\xe5\x01\xce\xf7\x97\x14M\x94n\xd0s\xcb\xbf\x93s\x1b\xc2k\x99\x07\x8d\xcd\xecA\x19\xa2qp\xecl#\xc6\x9c)\x982\xc8Jz\xdbg\xcc\x13')
+2026-05-31 12:31:57,458 - INFO - 127.0.0.1 - - [31/May/2026 12:31:57] "[31m[1m\x16\x03\x01\x06\xe0\x01\x00\x06\xdc\x03\x03\xaf\x85>\x15b\x03"t\x9d\x00e\xfc\x86\xe7\xda\x8f\xb94\xb4\x19\xf9\x99\x97\x15\x1c¦g\xfat\x8a\xbem \xd3Y\\\x0c\xda\x9f\xee\xf02\xc6d\xfe\x16\x1a\x1e\xfc?3\xce°}\xec\xd5\x1e\xf3\x88s\xe1T^\x09\xb9\x00 JJ\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06sjj\x00\x00D\xcd\x00\x05\x00\x03\x02h2\xff\x01\x00\x01\x00\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00#\x00\x00\x00\x0b\x00\x02\x01\x00\x003\x04\xef\x04\xedZZ\x00\x01\x00\x11\xec\x04\xc0\x9c\xc7\x9b¦<µpCo\xe9@\xa3H\xa8ot*)¶\xdab\x17z\xcc\x9b\xc8\x8b\x91*\x07\x9cy\x05d\xb9y\x94\xc7K\xc7Vb\xa33(:\xd7\x17C\xa2 \x99\x8aD\x97\x8a\x9e\x9c\xb3>\xd4\xc6\x9b_\xe4\x96c \x97x\xf6¤\xe5\x01\xce\xf7\x97\x14M\x94n\xd0s\xcb\xbf\x93s\x1b\xc2k\x99\x07\x8d\xcd\xecA\x19\xa2qp\xecl#\xc6\x9c)\x982\xc8Jz\xdbg\xcc\x13[0m" 400 -
+2026-05-31 12:31:57,458 - ERROR - 127.0.0.1 - - [31/May/2026 12:31:57] code 400, message Bad request version ('jj\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x93zz\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00#\x00\x00\x00')
+2026-05-31 12:31:57,458 - INFO - 127.0.0.1 - - [31/May/2026 12:31:57] "[31m[1m\x16\x03\x01\x07\x00\x01\x00\x06\xfc\x03\x03\xe0\x94\\\x07~s\x90r-\x98-\xc336\x03\\\xc1\x80\xf9\xef\x80\xe1\xf1\xf2\x10\x8b¶­\x9eu.® \x95*\xec%\xcc\x8a©\xfa\xd7\xe9\x7fx,\xc8\xd8BT\x02\xb8\x1b\x19H\xc1\xdc \x01\xfd\xa8|\\\x81\x9f\x00 jj\x13\x01\x13\x02\x13\x03\xc0+\xc0/\xc0,\xc00\xcc©\xcc\xa8\xc0\x13\xc0\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x93zz\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00#\x00\x00\x00[0m" 400 -
+2026-05-31 12:32:14,869 - INFO - 127.0.0.1 - - [31/May/2026 12:32:14] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-31 12:32:14,908 - INFO - 127.0.0.1 - - [31/May/2026 12:32:14] "GET /login?next=/ HTTP/1.1" 200 -
+2026-05-31 12:32:14,966 - INFO - 127.0.0.1 - - [31/May/2026 12:32:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-31 12:34:30,323 - INFO - 127.0.0.1 - - [31/May/2026 12:34:30] "GET /register HTTP/1.1" 200 -
+2026-05-31 12:34:36,240 - INFO - 127.0.0.1 - - [31/May/2026 12:34:36] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-31 12:34:36,246 - INFO - 127.0.0.1 - - [31/May/2026 12:34:36] "GET /login?next=/ HTTP/1.1" 200 -
+2026-05-31 12:34:48,453 - WARNING - Неудачная попытка входа: 656565
+2026-05-31 12:34:48,455 - INFO - 127.0.0.1 - - [31/May/2026 12:34:48] "POST /login?next=/ HTTP/1.1" 200 -
+2026-05-31 12:34:56,711 - INFO - 127.0.0.1 - - [31/May/2026 12:34:56] "GET /register HTTP/1.1" 200 -
+2026-05-31 12:36:01,202 - INFO - Новый пользователь зарегистрирован: islam
+2026-05-31 12:36:01,203 - INFO - 127.0.0.1 - - [31/May/2026 12:36:01] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-05-31 12:36:01,208 - INFO - 127.0.0.1 - - [31/May/2026 12:36:01] "GET /login HTTP/1.1" 200 -
+2026-05-31 12:36:07,867 - INFO - Пользователь вошёл: islam
+2026-05-31 12:36:07,869 - INFO - 127.0.0.1 - - [31/May/2026 12:36:07] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-31 12:36:07,883 - INFO - 127.0.0.1 - - [31/May/2026 12:36:07] "GET / HTTP/1.1" 200 -
+2026-05-31 12:37:24,657 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:37:24,658 - INFO - 127.0.0.1 - - [31/May/2026 12:37:24] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:37:24,665 - INFO - 127.0.0.1 - - [31/May/2026 12:37:24] "GET / HTTP/1.1" 200 -
+2026-05-31 12:37:42,654 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:37:42,655 - INFO - 127.0.0.1 - - [31/May/2026 12:37:42] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:37:42,662 - INFO - 127.0.0.1 - - [31/May/2026 12:37:42] "GET / HTTP/1.1" 200 -
+2026-05-31 12:38:06,053 - INFO - Сервер запущен
+2026-05-31 12:38:06,089 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-31 12:38:06,089 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-31 12:38:06,091 - INFO -  * Restarting with stat
+2026-05-31 12:38:06,893 - INFO - Сервер запущен
+2026-05-31 12:38:06,908 - WARNING -  * Debugger is active!
+2026-05-31 12:38:06,910 - INFO -  * Debugger PIN: 337-274-362
+2026-05-31 12:38:13,681 - INFO - 127.0.0.1 - - [31/May/2026 12:38:13] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-31 12:38:13,695 - INFO - 127.0.0.1 - - [31/May/2026 12:38:13] "GET /login HTTP/1.1" 200 -
+2026-05-31 12:38:15,264 - INFO - 127.0.0.1 - - [31/May/2026 12:38:15] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-31 12:38:15,271 - INFO - 127.0.0.1 - - [31/May/2026 12:38:15] "GET /login?next=/logout HTTP/1.1" 200 -
+2026-05-31 12:38:15,848 - INFO - 127.0.0.1 - - [31/May/2026 12:38:15] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-31 12:38:15,853 - INFO - 127.0.0.1 - - [31/May/2026 12:38:15] "GET /login?next=/logout HTTP/1.1" 200 -
+2026-05-31 12:38:26,387 - WARNING - Неудачная попытка входа: islam
+2026-05-31 12:38:26,389 - INFO - 127.0.0.1 - - [31/May/2026 12:38:26] "POST /login?next=/logout HTTP/1.1" 200 -
+2026-05-31 12:38:36,226 - INFO - Пользователь вошёл: islam
+2026-05-31 12:38:36,228 - INFO - 127.0.0.1 - - [31/May/2026 12:38:36] "[32mPOST /login?next=/logout HTTP/1.1[0m" 302 -
+2026-05-31 12:38:36,240 - INFO - 127.0.0.1 - - [31/May/2026 12:38:36] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:23,554 - INFO - 127.0.0.1 - - [31/May/2026 12:39:23] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:25,714 - INFO - 127.0.0.1 - - [31/May/2026 12:39:25] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:27,874 - INFO - 127.0.0.1 - - [31/May/2026 12:39:27] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:32,654 - INFO - Удалена заметка 1
+2026-05-31 12:39:32,655 - INFO - 127.0.0.1 - - [31/May/2026 12:39:32] "[32mGET /delete/1 HTTP/1.1[0m" 302 -
+2026-05-31 12:39:32,662 - INFO - 127.0.0.1 - - [31/May/2026 12:39:32] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:33,344 - INFO - Удалена заметка 2
+2026-05-31 12:39:33,344 - INFO - 127.0.0.1 - - [31/May/2026 12:39:33] "[32mGET /delete/2 HTTP/1.1[0m" 302 -
+2026-05-31 12:39:33,351 - INFO - 127.0.0.1 - - [31/May/2026 12:39:33] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:40,281 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:39:40,282 - INFO - 127.0.0.1 - - [31/May/2026 12:39:40] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:39:40,290 - INFO - 127.0.0.1 - - [31/May/2026 12:39:40] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:43,613 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:39:43,614 - INFO - 127.0.0.1 - - [31/May/2026 12:39:43] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:39:43,622 - INFO - 127.0.0.1 - - [31/May/2026 12:39:43] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:45,082 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:39:45,083 - INFO - 127.0.0.1 - - [31/May/2026 12:39:45] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:39:45,090 - INFO - 127.0.0.1 - - [31/May/2026 12:39:45] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:46,757 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:39:46,758 - INFO - 127.0.0.1 - - [31/May/2026 12:39:46] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:39:46,765 - INFO - 127.0.0.1 - - [31/May/2026 12:39:46] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:49,677 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:39:49,677 - INFO - 127.0.0.1 - - [31/May/2026 12:39:49] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:39:49,685 - INFO - 127.0.0.1 - - [31/May/2026 12:39:49] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:51,529 - INFO - Удалена заметка 2
+2026-05-31 12:39:51,530 - INFO - 127.0.0.1 - - [31/May/2026 12:39:51] "[32mGET /delete/2 HTTP/1.1[0m" 302 -
+2026-05-31 12:39:51,539 - INFO - 127.0.0.1 - - [31/May/2026 12:39:51] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:51,888 - INFO - Удалена заметка 3
+2026-05-31 12:39:51,889 - INFO - 127.0.0.1 - - [31/May/2026 12:39:51] "[32mGET /delete/3 HTTP/1.1[0m" 302 -
+2026-05-31 12:39:51,895 - INFO - 127.0.0.1 - - [31/May/2026 12:39:51] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:52,080 - INFO - Удалена заметка 4
+2026-05-31 12:39:52,080 - INFO - 127.0.0.1 - - [31/May/2026 12:39:52] "[32mGET /delete/4 HTTP/1.1[0m" 302 -
+2026-05-31 12:39:52,087 - INFO - 127.0.0.1 - - [31/May/2026 12:39:52] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:52,299 - INFO - Удалена заметка 5
+2026-05-31 12:39:52,300 - INFO - 127.0.0.1 - - [31/May/2026 12:39:52] "[32mGET /delete/5 HTTP/1.1[0m" 302 -
+2026-05-31 12:39:52,307 - INFO - 127.0.0.1 - - [31/May/2026 12:39:52] "GET / HTTP/1.1" 200 -
+2026-05-31 12:39:53,500 - INFO - Удалена заметка 1
+2026-05-31 12:39:53,501 - INFO - 127.0.0.1 - - [31/May/2026 12:39:53] "[32mGET /delete/1 HTTP/1.1[0m" 302 -
+2026-05-31 12:39:53,507 - INFO - 127.0.0.1 - - [31/May/2026 12:39:53] "GET / HTTP/1.1" 200 -
+2026-05-31 12:41:37,150 - INFO - 127.0.0.1 - - [31/May/2026 12:41:37] "GET / HTTP/1.1" 200 -
+2026-05-31 12:41:43,369 - INFO - 127.0.0.1 - - [31/May/2026 12:41:43] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-31 12:41:43,374 - INFO - 127.0.0.1 - - [31/May/2026 12:41:43] "GET /login HTTP/1.1" 200 -
+2026-05-31 12:41:44,511 - INFO - 127.0.0.1 - - [31/May/2026 12:41:44] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-31 12:41:44,517 - INFO - 127.0.0.1 - - [31/May/2026 12:41:44] "GET /login?next=/logout HTTP/1.1" 200 -
+2026-05-31 12:41:45,518 - INFO - 127.0.0.1 - - [31/May/2026 12:41:45] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-31 12:41:45,525 - INFO - 127.0.0.1 - - [31/May/2026 12:41:45] "GET /login?next=/logout HTTP/1.1" 200 -
+2026-05-31 12:41:47,001 - INFO - 127.0.0.1 - - [31/May/2026 12:41:47] "GET /register HTTP/1.1" 200 -
+2026-05-31 12:41:48,991 - INFO - 127.0.0.1 - - [31/May/2026 12:41:48] "GET /login HTTP/1.1" 200 -
+2026-05-31 12:41:49,831 - INFO - 127.0.0.1 - - [31/May/2026 12:41:49] "GET /register HTTP/1.1" 200 -
+2026-05-31 12:41:57,479 - INFO - 127.0.0.1 - - [31/May/2026 12:41:57] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-31 12:41:57,486 - INFO - 127.0.0.1 - - [31/May/2026 12:41:57] "GET /login?next=/logout HTTP/1.1" 200 -
+2026-05-31 12:42:16,021 - WARNING - Неудачная попытка входа: islam
+2026-05-31 12:42:16,023 - INFO - 127.0.0.1 - - [31/May/2026 12:42:16] "POST /login?next=/logout HTTP/1.1" 200 -
+2026-05-31 12:42:22,618 - INFO - Пользователь вошёл: islam
+2026-05-31 12:42:22,620 - INFO - 127.0.0.1 - - [31/May/2026 12:42:22] "[32mPOST /login?next=/logout HTTP/1.1[0m" 302 -
+2026-05-31 12:42:22,628 - INFO - 127.0.0.1 - - [31/May/2026 12:42:22] "GET / HTTP/1.1" 200 -
+2026-05-31 12:42:47,190 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:42:47,190 - INFO - 127.0.0.1 - - [31/May/2026 12:42:47] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:42:47,198 - INFO - 127.0.0.1 - - [31/May/2026 12:42:47] "GET / HTTP/1.1" 200 -
+2026-05-31 12:42:49,919 - INFO - Удалена заметка 1
+2026-05-31 12:42:49,920 - INFO - 127.0.0.1 - - [31/May/2026 12:42:49] "[32mGET /delete/1 HTTP/1.1[0m" 302 -
+2026-05-31 12:42:49,930 - INFO - 127.0.0.1 - - [31/May/2026 12:42:49] "GET / HTTP/1.1" 200 -
+2026-05-31 12:42:55,430 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:42:55,431 - INFO - 127.0.0.1 - - [31/May/2026 12:42:55] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:42:55,438 - INFO - 127.0.0.1 - - [31/May/2026 12:42:55] "GET / HTTP/1.1" 200 -
+2026-05-31 12:42:58,661 - INFO - Удалена заметка 1
+2026-05-31 12:42:58,661 - INFO - 127.0.0.1 - - [31/May/2026 12:42:58] "[32mGET /delete/1 HTTP/1.1[0m" 302 -
+2026-05-31 12:42:58,668 - INFO - 127.0.0.1 - - [31/May/2026 12:42:58] "GET / HTTP/1.1" 200 -
+2026-05-31 12:49:14,504 - INFO - 127.0.0.1 - - [31/May/2026 12:49:14] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-31 12:49:14,510 - INFO - 127.0.0.1 - - [31/May/2026 12:49:14] "GET /login HTTP/1.1" 200 -
+2026-05-31 12:49:17,101 - INFO - 127.0.0.1 - - [31/May/2026 12:49:17] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-05-31 12:49:17,107 - INFO - 127.0.0.1 - - [31/May/2026 12:49:17] "GET /login?next=/logout HTTP/1.1" 200 -
+2026-05-31 12:51:36,202 - INFO - 127.0.0.1 - - [31/May/2026 12:51:36] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-31 12:51:36,210 - INFO - 127.0.0.1 - - [31/May/2026 12:51:36] "GET /login?next=/ HTTP/1.1" 200 -
+2026-05-31 12:51:54,649 - INFO - Пользователь вошёл: islam
+2026-05-31 12:51:54,651 - INFO - 127.0.0.1 - - [31/May/2026 12:51:54] "[32mPOST /login?next=/ HTTP/1.1[0m" 302 -
+2026-05-31 12:51:54,658 - INFO - 127.0.0.1 - - [31/May/2026 12:51:54] "GET / HTTP/1.1" 200 -
+2026-05-31 12:52:12,403 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:52:12,403 - INFO - 127.0.0.1 - - [31/May/2026 12:52:12] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:52:12,410 - INFO - 127.0.0.1 - - [31/May/2026 12:52:12] "GET / HTTP/1.1" 200 -
+2026-05-31 12:52:21,967 - INFO - Добавлена заметка для пользователя 1
+2026-05-31 12:52:21,968 - INFO - 127.0.0.1 - - [31/May/2026 12:52:21] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-05-31 12:52:21,974 - INFO - 127.0.0.1 - - [31/May/2026 12:52:21] "GET / HTTP/1.1" 200 -
+2026-05-31 12:52:35,134 - INFO - Удалена заметка 1
+2026-05-31 12:52:35,134 - INFO - 127.0.0.1 - - [31/May/2026 12:52:35] "[32mGET /delete/1 HTTP/1.1[0m" 302 -
+2026-05-31 12:52:35,141 - INFO - 127.0.0.1 - - [31/May/2026 12:52:35] "GET / HTTP/1.1" 200 -
+2026-05-31 12:52:36,085 - INFO - Удалена заметка 2
+2026-05-31 12:52:36,086 - INFO - 127.0.0.1 - - [31/May/2026 12:52:36] "[32mGET /delete/2 HTTP/1.1[0m" 302 -
+2026-05-31 12:52:36,092 - INFO - 127.0.0.1 - - [31/May/2026 12:52:36] "GET / HTTP/1.1" 200 -
+2026-06-05 08:33:21,705 - INFO - Сервер запущен
+2026-06-05 08:33:21,732 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-05 08:33:21,733 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-05 08:33:21,734 - INFO -  * Restarting with stat
+2026-06-05 08:33:22,226 - INFO - Сервер запущен
+2026-06-05 08:33:22,235 - WARNING -  * Debugger is active!
+2026-06-05 08:33:22,241 - INFO -  * Debugger PIN: 337-274-362
+2026-06-05 08:33:30,221 - INFO - 127.0.0.1 - - [05/Jun/2026 08:33:30] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-05 08:33:30,250 - INFO - 127.0.0.1 - - [05/Jun/2026 08:33:30] "GET /login?next=/ HTTP/1.1" 200 -
+2026-06-05 08:33:30,287 - INFO - 127.0.0.1 - - [05/Jun/2026 08:33:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-05 08:33:36,805 - INFO - 127.0.0.1 - - [05/Jun/2026 08:33:36] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-05 08:33:36,809 - INFO - 127.0.0.1 - - [05/Jun/2026 08:33:36] "GET /login?next=/ HTTP/1.1" 200 -
+2026-06-05 08:33:41,940 - WARNING - Неудачная попытка входа: islam
+2026-06-05 08:33:41,942 - INFO - 127.0.0.1 - - [05/Jun/2026 08:33:41] "POST /login?next=/ HTTP/1.1" 200 -
+2026-06-05 08:47:28,196 - WARNING - Неудачная попытка входа: islam
+2026-06-05 08:47:28,197 - INFO - 127.0.0.1 - - [05/Jun/2026 08:47:28] "POST /login?next=/ HTTP/1.1" 200 -
+2026-06-05 08:47:30,327 - WARNING - Неудачная попытка входа: islam
+2026-06-05 08:47:30,328 - INFO - 127.0.0.1 - - [05/Jun/2026 08:47:30] "POST /login?next=/ HTTP/1.1" 200 -
+2026-06-05 08:47:33,226 - WARNING - Неудачная попытка входа: islam
+2026-06-05 08:47:33,227 - INFO - 127.0.0.1 - - [05/Jun/2026 08:47:33] "POST /login?next=/ HTTP/1.1" 200 -
+2026-06-05 08:47:39,532 - INFO - Пользователь вошёл: islam
+2026-06-05 08:47:39,533 - INFO - 127.0.0.1 - - [05/Jun/2026 08:47:39] "[32mPOST /login?next=/ HTTP/1.1[0m" 302 -
+2026-06-05 08:47:39,551 - INFO - 127.0.0.1 - - [05/Jun/2026 08:47:39] "GET / HTTP/1.1" 200 -
+2026-06-05 08:48:09,558 - INFO - Добавлена заметка для пользователя 1
+2026-06-05 08:48:09,558 - INFO - 127.0.0.1 - - [05/Jun/2026 08:48:09] "[32mPOST /add HTTP/1.1[0m" 302 -
+2026-06-05 08:48:09,563 - INFO - 127.0.0.1 - - [05/Jun/2026 08:48:09] "GET / HTTP/1.1" 200 -
+2026-06-05 08:48:12,214 - INFO - Удалена заметка 1
+2026-06-05 08:48:12,215 - INFO - 127.0.0.1 - - [05/Jun/2026 08:48:12] "[32mGET /delete/1 HTTP/1.1[0m" 302 -
+2026-06-05 08:48:12,219 - INFO - 127.0.0.1 - - [05/Jun/2026 08:48:12] "GET / HTTP/1.1" 200 -
+2026-06-05 08:54:32,838 - INFO - 127.0.0.1 - - [05/Jun/2026 08:54:32] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-06-05 08:54:32,844 - INFO - 127.0.0.1 - - [05/Jun/2026 08:54:32] "GET /login HTTP/1.1" 200 -
+2026-06-05 23:11:38,409 - INFO - Сервер запущен
+2026-06-05 23:11:38,453 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-05 23:11:38,453 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-05 23:11:38,456 - INFO -  * Restarting with stat
+2026-06-05 23:11:39,300 - INFO - Сервер запущен
+2026-06-05 23:11:39,316 - WARNING -  * Debugger is active!
+2026-06-05 23:11:39,342 - INFO -  * Debugger PIN: 337-274-362
+2026-06-05 23:11:41,620 - INFO - 127.0.0.1 - - [05/Jun/2026 23:11:41] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-05 23:11:41,639 - INFO - 127.0.0.1 - - [05/Jun/2026 23:11:41] "GET /login?next=/ HTTP/1.1" 200 -
+2026-06-05 23:11:41,694 - INFO - 127.0.0.1 - - [05/Jun/2026 23:11:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-05 23:11:43,948 - WARNING - Неудачная попытка входа: islam
+2026-06-05 23:11:43,950 - INFO - 127.0.0.1 - - [05/Jun/2026 23:11:43] "POST /login?next=/ HTTP/1.1" 200 -
+2026-06-05 23:11:45,293 - WARNING - Неудачная попытка входа: islam
+2026-06-05 23:11:45,296 - INFO - 127.0.0.1 - - [05/Jun/2026 23:11:45] "POST /login?next=/ HTTP/1.1" 200 -
+2026-06-05 23:11:49,190 - INFO - Пользователь вошёл: islam
+2026-06-05 23:11:49,192 - INFO - 127.0.0.1 - - [05/Jun/2026 23:11:49] "[32mPOST /login?next=/ HTTP/1.1[0m" 302 -
+2026-06-05 23:11:49,231 - INFO - 127.0.0.1 - - [05/Jun/2026 23:11:49] "GET / HTTP/1.1" 200 -
